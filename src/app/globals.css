@@ -1,0 +1,16 @@
+/* Inject Tailwind's base, components, and utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global defaults */
+body {
+  background-color: #f3f4f6; /* Light gray background */
+  color: #1a1a1a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom classes for your WPS layout */
+.wps-table-header {
+  @apply bg-gray-200 font-bold text-sm uppercase p-2 border;
+}
